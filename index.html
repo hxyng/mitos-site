@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mitos — medical chronologies for personal-injury firms</title>
-<meta name="description" content="Mitos turns a personal-injury case's medical records and bills into a dated chronology, a bill summary and a first-draft demand letter. Every line is cited to its page. Runs on your office computer.">
+<meta name="description" content="Mitos turns a personal-injury case's medical records and bills into a dated chronology, a bill summary and a first-draft demand letter. Every line is cited to its page. Each firm gets its own private, encrypted Mitos, with a BAA.">
 <meta property="og:title" content="Mitos — medical chronologies for personal-injury firms">
 <meta property="og:description" content="A dated chronology, bill summary and demand draft from a case's medical records, with every line cited to its page.">
 <meta property="og:image" content="assets/demo-poster.jpg">
@@ -191,6 +191,14 @@ a{color:inherit;text-decoration:none}
 .lp-mock{width:min(100%,380px);padding:6px 18px;font-size:.875rem}
 .lp-mock-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.075)}
 .lp-mock-row:last-child{border-bottom:0}
+.lp-prices{display:grid;gap:var(--g);grid-template-columns:1fr;padding:0 var(--pad)}
+@media (min-width:768px){.lp-prices{grid-template-columns:1fr 1fr}}
+.lp-price{padding:28px 24px}
+.lp-price h3{margin:0 0 8px}
+.lp-amt{font-size:2.5rem;font-weight:600;letter-spacing:-.02em;margin:0 0 12px}
+.lp-amt small{font-size:1rem;font-weight:400;color:var(--muted)}
+.lp-price ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.7}
+.lp-price-note{padding:24px var(--pad) 0;max-width:72ch}
 .lp-mock-row span{color:var(--muted)}
 .lp-mock-row span.lp-check{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#000;color:#fff;font-size:.6875rem}
 
@@ -315,10 +323,12 @@ a{color:inherit;text-decoration:none}
     <nav class="lp-nav" aria-label="Main">
       <ul class="nav-links">
         <li class="lp-anchor"><a href="#how">How it works</a></li>
+        <li class="lp-anchor"><a href="#security">Security</a></li>
+        <li class="lp-anchor"><a href="#pricing">Pricing</a></li>
         <li class="lp-anchor"><a href="#faq">Questions</a></li>
         <li class="lp-anchor"><a href="#about">Contact</a></li>
       </ul>
-      <a class="btn lp-go" href="mailto:hxyvng@gmail.com?subject=20%20minutes%20about%20Mitos">Book a demo</a>
+      <a class="btn lp-go" href="mailto:hello@mitoshq.com?subject=20%20minutes%20about%20Mitos">Book a demo</a>
     </nav>
   </div>
 </header>
@@ -331,14 +341,14 @@ a{color:inherit;text-decoration:none}
           <p class="lp-eyebrow">Medical chronologies for personal-injury firms</p>
           <h1>Every visit, cited to its page.</h1>
           <div class="lp-actions">
-            <a class="btn lp-go" href="mailto:hxyvng@gmail.com?subject=20%20minutes%20about%20Mitos">Book a 20-minute demo</a>
+            <a class="btn lp-go" href="mailto:hello@mitoshq.com?subject=20%20minutes%20about%20Mitos">Book a 20-minute demo</a>
             <a class="btn lp-dial" href="assets/demo.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l5.5-3.5z"/></svg>Watch the 1-minute demo</a>
           </div>
         </div>
         <div class="lp-hero-side">
           <p class="lp-lede">Mitos reads a case's medical records and bills, then drafts the dated chronology, the bill summary and the issues an adjuster will raise. Your paralegal checks each line against its source page and stays in charge.</p>
           <p class="lp-lede">I'll show it on a fictional case. No records needed.</p>
-          <p class="lp-fine">Runs on one Windows computer in your office. <strong>Your records never go to a Mitos server.</strong></p>
+          <p class="lp-fine">Runs in the browser, in your firm's own private, encrypted Mitos. <strong>Nothing to install, and we sign a BAA with you.</strong> From $497 a month; your first case is free.</p>
         </div>
       </div>
       <div class="lp-card lp-omni" id="demo">
@@ -389,7 +399,7 @@ a{color:inherit;text-decoration:none}
             </div>
           </div>
           <h3>What comes back from one case</h3>
-          <p>The numbers from the sample case in the demo, read on an ordinary laptop.</p>
+          <p>The numbers from the fictional sample case in the demo.</p>
         </div>
       </div>
     </div>
@@ -447,7 +457,7 @@ a{color:inherit;text-decoration:none}
           <div class="lp-tile-art"><img src="assets/shot-flags.jpg" width="1600" height="950" loading="lazy" alt="The case's review flags with links to their source pages"></div>
           <div class="lp-tile-copy">
             <h3>Nothing unconfirmed slips in</h3>
-            <p>AI wording that can't be found on the page goes to a review list, not the chronology.</p>
+            <p>Anything Mitos can't confirm on the page goes to a review list, not the chronology.</p>
           </div>
         </div>
         <div class="lp-card lp-tile lp-t-warm">
@@ -461,33 +471,33 @@ a{color:inherit;text-decoration:none}
     </div>
   </section>
 
-  <section class="lp-sec">
+  <section class="lp-sec" id="security">
     <div class="lp-c lp-rail">
       <i class="lp-mark lp-mark-l" aria-hidden="true"></i><i class="lp-mark lp-mark-r" aria-hidden="true"></i>
       <div class="lp-head">
-        <h2>Your records stay in your office.</h2>
-        <p class="lp-head-side">Mitos is a Windows program, not a website you upload client files to.</p>
+        <h2>Your records, in your firm's own private Mitos.</h2>
+        <p class="lp-head-side">Your firm gets its own environment on Amazon Web Services in the US: its own server, and storage encrypted with a key used only for your firm. No other firm's records share your server, storage or key.</p>
       </div>
       <ul class="lp-nots">
         <li class="lp-n-0">
-          <span class="lp-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
-          <span>Runs on your computer<small>Cases are stored on the office PC it's installed on. No Mitos server, no account to log into.</small></span>
-          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          <span class="lp-icon"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <span>A BAA with us<small>We sign a Business Associate Agreement with your firm, and Amazon's BAA covers the infrastructure underneath.</small></span>
+          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
         </li>
         <li class="lp-n-1">
-          <span class="lp-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></span>
-          <span>Delete a case completely<small>When your retention schedule says so, one button removes a case and all its files.</small></span>
-          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+          <span class="lp-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span>
+          <span>Two-step sign-in, a logged trail<small>Every user signs in with a two-step code, and idle sessions sign out after 30 minutes. An access log records who opened what, without storing record text.</small></span>
+          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
         </li>
         <li class="lp-n-2">
-          <span class="lp-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c0-1.4-1.3-2.5-3-2.5s-3 1-3 2.3c0 3.2 6 1.8 6 5 0 1.4-1.3 2.7-3 2.7s-3-1.1-3-2.5M12 5.5v13"/></svg></span>
-          <span>A cost cap on every case<small>AI reading sends page text to the model only to read it, and stops before any case that would cost more than your cap.</small></span>
-          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>
+          <span class="lp-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <span>No logins for us<small>No one at Mitos has a login to your firm's Mitos. Administrative access to stored files is used only at your request or in an incident we tell you about, and AWS logs it.</small></span>
+          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
         </li>
         <li class="lp-n-3">
-          <span class="lp-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span>
-          <span>A person sets it up<small>I install it with you, check the computer's encryption, and walk your paralegal through the first case.</small></span>
-          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          <span class="lp-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></span>
+          <span>Backups, and a clean exit<small>Daily backups are kept 35 days. Delete a case with one button. If you leave, we delete your firm's server and storage, and backups expire within 35 days.</small></span>
+          <svg class="lp-art" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
         </li>
       </ul>
     </div>
@@ -510,16 +520,16 @@ a{color:inherit;text-decoration:none}
           </div></div>
         </div>
         <div class="lp-row">
-          <div class="lp-row-copy"><h3>2. Installed on one office PC</h3><p>We set it up together on a computer you choose. It takes about half an hour, with no IT department needed.</p></div>
+          <div class="lp-row-copy"><h3>2. Your firm's private Mitos, set up</h3><p>We sign the BAA, set up your firm's own Mitos, and walk your paralegal through sign-in. Nothing to install, and no IT department needed.</p></div>
           <div class="lp-row-mock"><div class="lp-white lp-mock">
-            <div class="lp-mock-row">Windows 10 or 11<span class="lp-check" aria-label="Yes">✓</span></div>
-            <div class="lp-mock-row">Admin rights<span>Not needed</span></div>
-            <div class="lp-mock-row">Other software<span>None</span></div>
-            <div class="lp-mock-row">Drive encryption<span class="lp-check" aria-label="Checked">✓</span></div>
+            <div class="lp-mock-row">Software to install<span>None, it runs in the browser</span></div>
+            <div class="lp-mock-row">BAA<span>Signed first</span></div>
+            <div class="lp-mock-row">Sign-in<span>Two-step code</span></div>
+            <div class="lp-mock-row">Where it runs<span>AWS, United States</span></div>
           </div></div>
         </div>
         <div class="lp-row">
-          <div class="lp-row-copy"><h3>3. Your first real case</h3><p>Your paralegal loads a case, reviews the draft, and exports what your team already uses.</p></div>
+          <div class="lp-row-copy"><h3>3. Your first case, free</h3><p>Pick a case you've already closed. Your paralegal loads it, reviews the draft and compares it to the chronology you already have. You pay nothing unless you decide to continue.</p></div>
           <div class="lp-row-mock"><div class="lp-white lp-mock">
             <div class="lp-mock-row">Chronology<span>Word, CSV</span></div>
             <div class="lp-mock-row">Bill summary<span>By provider, with pages</span></div>
@@ -530,6 +540,29 @@ a{color:inherit;text-decoration:none}
     </div>
   </section>
 
+  <section class="lp-sec" id="pricing">
+    <div class="lp-c lp-rail">
+      <i class="lp-mark lp-mark-l" aria-hidden="true"></i><i class="lp-mark lp-mark-r" aria-hidden="true"></i>
+      <div class="lp-head">
+        <h2>A flat monthly price.</h2>
+        <p class="lp-head-side">About $100 a case, against $500 to $5,000 for an outsourced chronology. Month to month, cancel anytime by email. Never a share of a recovery.</p>
+      </div>
+      <div class="lp-prices">
+        <div class="lp-card lp-price">
+          <h3>Starter</h3>
+          <p class="lp-amt">$497<small> / month</small></p>
+          <ul><li>5 cases a month</li><li>3 named users</li><li>$99 per extra case</li></ul>
+        </div>
+        <div class="lp-card lp-price">
+          <h3>Founding Firm</h3>
+          <p class="lp-amt">$1,497<small> / month</small></p>
+          <ul><li>15 cases a month</li><li>5 named users, priority support</li><li>$99 per extra case</li></ul>
+        </div>
+      </div>
+      <p class="lp-fine lp-price-note">Your first case is free. The $2,500 setup fee is waived, and the price is locked for 12 months for our first firms. Mitos is new and has no customer stories yet, which is why you start on a closed case you already know.</p>
+    </div>
+  </section>
+
   <section class="lp-sec" id="faq">
     <div class="lp-c lp-rail">
       <i class="lp-mark lp-mark-l" aria-hidden="true"></i><i class="lp-mark lp-mark-r" aria-hidden="true"></i>
@@ -537,9 +570,11 @@ a{color:inherit;text-decoration:none}
       <dl class="lp-faq">
         <div><dt>Does it replace my paralegal?</dt><dd>No. It does the first pass so your paralegal starts from a cited draft instead of a stack of PDFs. Every line still gets checked, and checking is fast.</dd></div>
         <div><dt>What if it gets something wrong?</dt><dd>Every entry, bill and flag cites its page, so a wrong line is easy to spot and fix. You can edit, remove or add entries, and changes are kept in the case's history.</dd></div>
-        <div><dt>What computer does it need?</dt><dd>One Windows 10 or 11 computer. Turn on its drive encryption (BitLocker) before adding client records; Mitos warns you if it can't tell.</dd></div>
-        <div><dt>Can I get the results out?</dt><dd>Yes. The chronology exports to Word and to CSV for Excel, and the demand draft exports to Word.</dd></div>
-        <div><dt>Do you have a Mac version?</dt><dd>Not yet. Tell me if you need one.</dd></div>
+        <div><dt>Do we install anything or need an AI account?</dt><dd>No. Mitos runs in the browser on Windows or Mac, and there's no software or AI key for your firm to set up.</dd></div>
+        <div><dt>Is it HIPAA compliant?</dt><dd>No vendor can honestly promise that on its own. What we can say: your firm gets its own encrypted environment, we sign a BAA with you, Amazon's BAA covers the infrastructure, and every user signs in with two steps. Ask for our security summary.</dd></div>
+        <div><dt>Who at Mitos can see our records?</dt><dd>No one at Mitos has a login to your firm's Mitos. Our AWS administrator can technically reach the stored files, which is how a backup gets restored, so we do that only at your request or during an incident we tell you about. AWS records every such action.</dd></div>
+        <div><dt>How accurate is it?</dt><dd>It misses some things and sometimes flags something that isn't there, which is why every line cites its page. So far it's been measured only on fictional test records; your free closed case is the real test.</dd></div>
+        <div><dt>Can I get the results out?</dt><dd>Yes. The chronology exports to Word and to CSV for Excel, and the demand draft exports to Word. If you cancel, download what you want to keep first.</dd></div>
         <div><dt>Do I send records for the demo?</dt><dd>No. The demo uses a fictional case. Nothing from your files is needed.</dd></div>
       </dl>
       <div class="lp-about" id="about">
@@ -549,7 +584,7 @@ a{color:inherit;text-decoration:none}
         </div>
         <div>
           <h2 class="lp-about-h">Contact</h2>
-          <p><a href="mailto:hxyvng@gmail.com">hxyvng@gmail.com</a></p>
+          <p><a href="mailto:hello@mitoshq.com">hello@mitoshq.com</a></p>
           <p>Mitos · PO Box 66 · Noble, OK 73068</p>
         </div>
       </div>
@@ -564,14 +599,14 @@ a{color:inherit;text-decoration:none}
       </div>
       <div class="lp-actions">
         <a class="btn" href="#demo">Watch the demo</a>
-        <a class="btn lp-go" href="mailto:hxyvng@gmail.com?subject=20%20minutes%20about%20Mitos">Book a demo</a>
+        <a class="btn lp-go" href="mailto:hello@mitoshq.com?subject=20%20minutes%20about%20Mitos">Book a demo</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">© 2026 Mitos · <a href="mailto:hxyvng@gmail.com">Contact</a></div>
+  <div class="wrap">© 2026 Miba LLC · Mitos is software for attorneys and their staff and does not give legal advice · <a href="mailto:hello@mitoshq.com">Contact</a> · <a href="mailto:security@mitoshq.com">Security</a></div>
 </footer>
 </body>
 </html>
